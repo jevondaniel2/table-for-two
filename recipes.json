@@ -1,6 +1,115 @@
 {
- "updated": "2026-10-25",
+ "updated": "2026-11-30",
  "recipes": [
+  {
+   "id": "ig-yum-yum-potato-bowl",
+   "title": "Yum-Yum Potato Bowl",
+   "source": "ig",
+   "status": "ready",
+   "meal": [
+    "lunch",
+    "dinner"
+   ],
+   "protein": "chicken",
+   "base": "potato",
+   "creator": "@squenchlift",
+   "twist": "Chicken and potatoes air fried together, tossed in a creamy yum-yum sauce. Makes 2 big serves.",
+   "serves": "2 serves",
+   "per": {
+    "jevon": {
+     "kcal": 896,
+     "p": 120,
+     "c": 84,
+     "f": 9
+    },
+    "jaiden": {
+     "kcal": 896,
+     "p": 120,
+     "c": 84,
+     "f": 9
+    }
+   },
+   "portion": {
+    "jevon": "About ¾ of a serve (~670 kcal, 90g protein) with green beans on the side",
+    "jaiden": "About ¾ of a serve too"
+   },
+   "ingredients": [
+    "900g chicken breast (2–3 breasts), whole",
+    "2 lb (about 900g) potatoes, any kind",
+    "Garlic salt, black pepper, paprika, MSG",
+    "Yum-yum sauce: 200g non-fat plain Greek yoghurt",
+    "60g sugar-free ketchup",
+    "2 tbsp sugar-free maple syrup",
+    "1 tbsp light butter",
+    "2 tsp lemon juice",
+    "4 packets low-calorie sweetener",
+    "Pinch of garlic salt"
+   ],
+   "method": [
+    "Wash the potatoes and dice into small cubes. Add to a large bowl with the whole chicken breasts, season with the garlic salt, pepper, paprika and MSG, and mix well.",
+    "Lay everything flat in the air fryer basket. Air fry at 400°F (about 200°C) for 30 minutes, flipping halfway.",
+    "In a bowl, mix all the yum-yum sauce ingredients.",
+    "Dice the chicken, toss it and the potatoes through the sauce and finish with parsley (the original post is cut off here, so this last step is how it's shown in the video)."
+   ],
+   "tags": [
+    "Air fryer",
+    "High protein"
+   ],
+   "notes": "Macros are the creator's, per serve (recipe makes 2): 896 kcal, 9g fat, 84g carbs, 120g protein."
+  },
+  {
+   "id": "ig-chocolate-crunch-cake",
+   "title": "Chocolate Crunch Cake",
+   "source": "ig",
+   "status": "to-try",
+   "meal": [
+    "sweet",
+    "snack"
+   ],
+   "protein": "dairy",
+   "base": "cereal",
+   "creator": "@chestbrah.official (recipe: @dinero.wellness)",
+   "twist": "Warm chocolate microwave cake with a crunchy chocolate cornflake top. A 60-second finisher.",
+   "serves": "2 serves",
+   "per": {
+    "jevon": {
+     "kcal": 206,
+     "p": 19.5,
+     "c": 28,
+     "f": 4.5
+    },
+    "jaiden": {
+     "kcal": 206,
+     "p": 19.5,
+     "c": 28,
+     "f": 4.5
+    }
+   },
+   "portion": {
+    "jevon": "1 serve (half the recipe)",
+    "jaiden": "same"
+   },
+   "ingredients": [
+    "¼ cup self-raising flour",
+    "1 scoop whey protein",
+    "1 egg",
+    "½ cup sugar-free maple syrup (split)",
+    "4 tbsp cocoa powder (split)",
+    "¾ cup corn flakes"
+   ],
+   "method": [
+    "Mix the flour, whey, egg, half the cocoa and ¼ cup of the syrup.",
+    "Microwave for 60 seconds.",
+    "In another bowl, mix the remaining syrup and cocoa.",
+    "Fold in the corn flakes until coated.",
+    "Top the cake with the crunch."
+   ],
+   "tags": [
+    "Dessert",
+    "Quick"
+   ],
+   "notes": "Macros per serve (makes 2): 206 kcal, 19.5g protein, 28g carbs, 4.5g fat."
+  },
   {
    "id": "h-protein-banana-bread",
    "title": "Protein Banana Bread",

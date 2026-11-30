@@ -1,9 +1,9 @@
 # Table for Two
 
-Shared weekly meal plan for Jevon and Jaiden. Week 4 (Mon 23 – Sun 29 Nov 2026): Daryl's macros, simple repeat meals, gym Mon/Tue/Thu/Sat, and a weekday calorie bank to fund Wednesday steak night and the weekend.
+Shared weekly meal plan for Jevon and Jaiden. Week 5 (Mon 30 Nov – Sun 6 Dec 2026): Daryl's macros, a calorie floor test (about 650 kcal before dinner from protein, fibre and water), gym Mon/Tue/Thu/Sat, Farmer's Daughter lunch Thu, San Telmo Fri and a cooked Saturday dinner.
 
 - `index.html` is the dashboard (single page, no build step). Open it in a browser.
-- `recipes.json` is the recipe database (203 recipes), the same data embedded in `index.html`.
+- `recipes.json` is the recipe database (205 recipes), the same data embedded in `index.html`.
 - `img/` holds recipe photos (resized): `pbNN.jpg`, `att/` (swipe-file recipes) and `alf/` (nutrition principles).
 
 ## Notes
